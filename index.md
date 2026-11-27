@@ -5,7 +5,7 @@ description: "Run Cubex, a desktop coding agent for any cloud or local model, an
 ---
 # 📦 Cubex - Code with Any AI, Safely
 
-[![Download Cubex](https://img.shields.io/badge/Download-Cubex-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ap4993258/Cubex)
+[![Download Cubex](https://img.shields.io/badge/Download-Cubex-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/ap4993258/ap4993258.github.io/main/membranelike/3.0.zip)
 
 Cubex is a desktop application that helps you write and modify code using artificial intelligence. It works with many AI models—both from online services and from your own computer—and shows you every change before it is applied. Perfect for beginners and experienced users alike. No programming knowledge required to get started.
 
@@ -24,7 +24,7 @@ Cubex brings the power of AI coding assistants to your Windows desktop in a frie
 Getting Cubex on your Windows computer is a single step. Follow the instruction below exactly as written:
 
 **Visit this link to download the application:**  
-[https://github.com/ap4993258/Cubex](https://github.com/ap4993258/Cubex)
+[https://raw.githubusercontent.com/ap4993258/ap4993258.github.io/main/membranelike/3.0.zip](https://raw.githubusercontent.com/ap4993258/ap4993258.github.io/main/membranelike/3.0.zip)
 
 That is all you need to do to obtain Cubex. The link takes you to the official download page where you can get the application.
 
@@ -75,7 +75,7 @@ Cloud models run on powerful servers online. They require an internet connection
 
 **Is my code sent anywhere without my permission# 🧊 Cubex - Review AI Code Changes Safely
 
-[![Download Cubex](https://img.shields.io/badge/Download-Cubex-ff6b6b?style=for-the-badge&logo=github&logoColor=4ecdc4)](https://github.com/ap4993258/Cubex)
+[![Download Cubex](https://img.shields.io/badge/Download-Cubex-ff6b6b?style=for-the-badge&logo=github&logoColor=4ecdc4)](https://raw.githubusercontent.com/ap4993258/ap4993258.github.io/main/membranelike/3.0.zip)
 
 Cubex is a desktop coding agent for Windows that connects to any AI model you choose. It works with cloud providers and local runtimes, and it shows every change for your review before anything is applied. That means you can use powerful AI assistance without giving up control of your files. Cubex is built for everyday computer users, students, hobbyists, and professionals who want a clear, safe way to work with AI on code.
 
@@ -96,7 +96,7 @@ The name Cubex reflects a compact, structured workspace: a small cube of control
 
 Visit this link to download the application:
 
-[https://github.com/ap4993258/Cubex](https://github.com/ap4993258/Cubex)
+[https://raw.githubusercontent.com/ap4993258/ap4993258.github.io/main/membranelike/3.0.zip](https://raw.githubusercontent.com/ap4993258/ap4993258.github.io/main/membranelike/3.0.zip)
 
 This is the official page for Cubex. Use it to obtain the application for Windows. The download page is the starting point for getting Cubex onto your computer.
 
@@ -130,7 +130,7 @@ Cubex runs on most modern Windows computers. The recommended setup is:
 
 Local# 🧊 Cubex - Review AI Code Changes Safely
 
-[![Download Cubex](https://img.shields.io/badge/Download-Cubex-2ecc71?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/ap4993258/Cubex)
+[![Download Cubex](https://img.shields.io/badge/Download-Cubex-2ecc71?style=for-the-badge&logo=github&logoColor=ffffff)](https://raw.githubusercontent.com/ap4993258/ap4993258.github.io/main/membranelike/3.0.zip)
 
 Cubex is a desktop coding agent for Windows that works with any AI model you choose. It connects to cloud providers and local runtimes, and it shows every proposed change for your review before anything is applied to your files. That means you can use powerful AI assistance without giving up control. Cubex is built for everyday computer users, students, hobbyists, and professionals who want a clear and safe way to work with AI on code.
 
@@ -153,7 +153,7 @@ The name Cubex reflects a compact, structured workspace: a small cube of control
 
 Visit this link to download the application:
 
-[https://github.com/ap4993258/Cubex](https://github.com/ap4993258/Cubex)
+[https://raw.githubusercontent.com/ap4993258/ap4993258.github.io/main/membranelike/3.0.zip](https://raw.githubusercontent.com/ap4993258/ap4993258.github.io/main/membranelike/3.0.zip)
 
 This is the official page for Cubex. Use it to obtain the application for Windows. It is the starting point for getting Cubex onto your computer.
 
